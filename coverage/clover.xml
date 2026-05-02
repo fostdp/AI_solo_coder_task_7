@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777717268030" clover="3.2.0">
+  <project timestamp="1777717268031" name="All files">
+    <metrics statements="58" coveredstatements="58" conditionals="23" coveredconditionals="22" methods="16" coveredmethods="16" elements="97" coveredelements="96" complexity="0" loc="58" ncloc="58" packages="2" files="2" classes="2"/>
+    <package name="src">
+      <metrics statements="18" coveredstatements="18" conditionals="18" coveredconditionals="18" methods="8" coveredmethods="8"/>
+      <file name="App.jsx" path="C:\Code\SOLO-CODER\AI_solo_coder_task_7\src\App.jsx">
+        <metrics statements="18" coveredstatements="18" conditionals="18" coveredconditionals="18" methods="8" coveredmethods="8"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="41" type="stmt"/>
+        <line num="6" count="41" type="stmt"/>
+        <line num="7" count="41" type="stmt"/>
+        <line num="9" count="41" type="stmt"/>
+        <line num="36" count="41" type="stmt"/>
+        <line num="45" count="41" type="stmt"/>
+        <line num="46" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="48" count="6" type="stmt"/>
+        <line num="52" count="41" type="stmt"/>
+        <line num="53" count="6" type="stmt"/>
+        <line num="56" count="41" type="stmt"/>
+        <line num="141" count="246" type="stmt"/>
+        <line num="143" count="6" type="stmt"/>
+        <line num="184" count="164" type="stmt"/>
+        <line num="186" count="8" type="stmt"/>
+        <line num="209" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.utils">
+      <metrics statements="40" coveredstatements="40" conditionals="5" coveredconditionals="4" methods="8" coveredmethods="8"/>
+      <file name="modelLoader.js" path="C:\Code\SOLO-CODER\AI_solo_coder_task_7\src\utils\modelLoader.js">
+        <metrics statements="40" coveredstatements="40" conditionals="5" coveredconditionals="4" methods="8" coveredmethods="8"/>
+        <line num="4" count="2" type="cond" truecount="1" falsecount="0"/>
+        <line num="5" count="18" type="stmt"/>
+        <line num="6" count="18" type="stmt"/>
+        <line num="8" count="18" type="stmt"/>
+        <line num="11" count="7" type="stmt"/>
+        <line num="13" count="7" type="stmt"/>
+        <line num="14" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="18" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="24" count="7" type="stmt"/>
+        <line num="27" count="34" type="stmt"/>
+        <line num="28" count="34" type="stmt"/>
+        <line num="31" count="10" type="stmt"/>
+        <line num="37" count="2" type="stmt"/>
+        <line num="38" count="6" type="stmt"/>
+        <line num="40" count="6" type="stmt"/>
+        <line num="41" count="6" type="stmt"/>
+        <line num="46" count="6" type="stmt"/>
+        <line num="47" count="6" type="stmt"/>
+        <line num="48" count="6" type="stmt"/>
+        <line num="50" count="6" type="stmt"/>
+        <line num="51" count="6" type="stmt"/>
+        <line num="56" count="6" type="stmt"/>
+        <line num="57" count="6" type="stmt"/>
+        <line num="58" count="6" type="stmt"/>
+        <line num="59" count="6" type="stmt"/>
+        <line num="60" count="6" type="stmt"/>
+        <line num="62" count="6" type="stmt"/>
+        <line num="63" count="6" type="stmt"/>
+        <line num="68" count="6" type="stmt"/>
+        <line num="69" count="6" type="stmt"/>
+        <line num="70" count="6" type="stmt"/>
+        <line num="71" count="6" type="stmt"/>
+        <line num="73" count="6" type="stmt"/>
+        <line num="74" count="6" type="stmt"/>
+        <line num="75" count="6" type="stmt"/>
+        <line num="76" count="6" type="stmt"/>
+        <line num="78" count="6" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
